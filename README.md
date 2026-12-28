@@ -1,4 +1,11 @@
 # server-setup
+
+> [!NOTE]
+> #### I discovered [Ansible](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html) so this repository has no sense for me.
+> I leave it as public archive for the record.
+
+<br/>
+
 This script helps to configure a fresh Debian 13 server.
 
 > [!WARNING]
